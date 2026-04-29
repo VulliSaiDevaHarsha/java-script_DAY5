@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let movie={
+            name:"bahubali",
+            hero:"Prabhas",
+            heroine:"Anushka"
+        }
+        document.write(movie.hero)
+        console.log(movie)
+        document.write("<br>")
+        
+        movie["heroine2"]="Tamanna"
+        document.write(movie.heroine2)
+        console.log(movie)
+
+        JSON.stringify(movie)//it converts object into strings
+        document.write(JSON.stringify(movie),"<br>")//it converts object into strings and print output
+        console.log(JSON.stringify(movie))
+        console.table(movie)
+        
+    </script>
+</body>
+</html>
